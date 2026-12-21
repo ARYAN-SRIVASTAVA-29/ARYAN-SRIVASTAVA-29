@@ -20,4 +20,4 @@ I’m also curious about how much of an agent’s performance comes from the mod
 
 ---
 
-[Email](mailto:mainaryansrivastav@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryan-srivastava-610b84225/) · [X](https://twitter.com/aryan60238)
+[Email](mailto:mainaryansrivastav@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryan-srivastava-610b84225/) · [X](https://x.com/Aryan_29x)
