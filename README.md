@@ -1,6 +1,8 @@
 # Aryan Srivastava
 
-I build **AI systems**. My current work focuses on **reinforcement learning (RL) environments** and **sandboxed execution** for training and evaluating language model agents.
+I work on **machine learning and AI systems**, with interests spanning deep learning, language models, agentic systems, and AI infrastructure.
+
+I’m particularly interested in how models learn, reason, and interact with their environments, and how we can build increasingly capable and autonomous systems.
 
 ## Areas of work
 
