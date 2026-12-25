@@ -1,6 +1,6 @@
 # Aryan Srivastava
 
-I work on **machine learning and AI systems**, with interests spanning deep learning, language models, agentic systems, and AI infrastructure.
+I work on **AI systems and Machine learning**, with interests spanning deep learning, language models, agentic systems, and AI infrastructure.
 
 I’m particularly interested in how models learn, reason, and interact with their environments, and how we can build increasingly capable and autonomous systems.
 
